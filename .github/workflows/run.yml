@@ -1,7 +1,7 @@
 name: 刷步数
 
 on:
-  schedule:
+  schedule: # scheduled daily
     - cron: '12 9 * * *'
   workflow_dispatch:
 
